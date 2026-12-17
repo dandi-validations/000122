@@ -1,0 +1,35 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:35:24,029 [    INFO] Validating 5 files
+2026-12-17 13:35:30,939 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:30,957 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:31,003 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:31,043 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:31,308 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:31,758 [    INFO] [1/5] sub-P4/sub-P4_ses-20200104T031322.nwb: 2 issues
+2026-12-17 13:35:31,759 [    INFO] [2/5] sub-P5/sub-P5_ses-20200105T045735.nwb: 2 issues
+2026-12-17 13:35:31,759 [    INFO] [3/5] sub-P1/sub-P1_ses-20200101T021616.nwb: 2 issues
+2026-12-17 13:35:31,886 [    INFO] [4/5] sub-P3/sub-P3_ses-20200103T022038.nwb: 2 issues
+2026-12-17 13:35:32,089 [    INFO] [5/5] sub-P2/sub-P2_ses-20200102T002921.nwb: 2 issues
+2026-12-17 13:35:32,808 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 15
+By severity:
+  ERROR: 5
+  WARNING: 5
+  INFO: 5
+By validator:
+  nwbinspector: 10
+  dandi: 5
+By standard:
+  N/A: 10
+  DANDI-LAYOUT: 5
+2026-12-17 13:35:32,808 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.35.22Z-3795.log
+2026-12-17 13:35:33,426 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.35.33Z-6140.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
